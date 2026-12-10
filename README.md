@@ -46,7 +46,7 @@ works/
 │   ├── Silent_Reckoning·1987_关卡+剧情.docx
 │   ├── 游戏项目人员分工表.xlsx
 │   └── 展示视频.mp4
-└── Dafeng_Hongzhong_Mahjong/     # 作品 02 · 大丰红中麻将
+└── Dafeng_Hongzhong_Mahjong/     # 作品 02 · 大枫红中麻将
     ├── README.md                 # 作品说明、玩法与工程记录
     └── cover.svg                 # 作品集封面插画
 ```
