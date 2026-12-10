@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img" aria-labelledby="title desc">
+  <title id="title">大丰红中麻将作品集封面插画</title>
+  <desc id="desc">绿金色麻将桌与红色中牌的作品集封面，不是游戏截图。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#062d27"/>
+      <stop offset="1" stop-color="#0d5740"/>
+    </linearGradient>
+    <linearGradient id="felt" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#175c46"/>
+      <stop offset="1" stop-color="#0b392f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3dfa2"/>
+      <stop offset="0.55" stop-color="#c9a85e"/>
+      <stop offset="1" stop-color="#8f7134"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff9e8"/>
+      <stop offset="1" stop-color="#e4d5ae"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="700" rx="28" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1552" height="652" rx="22" fill="none" stroke="url(#gold)" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M56 118h488" stroke="#d9bd76" stroke-opacity=".5" stroke-width="2"/>
+  <text x="80" y="94" fill="#e5ce91" font-size="20" font-family="Arial, sans-serif" letter-spacing="5">LOCAL TABLE · LOCAL RULES</text>
+  <text x="80" y="235" fill="#fff2d0" font-size="76" font-weight="700" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif">大丰红中麻将</text>
+  <text x="84" y="302" fill="#d9c78f" font-size="27" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif">四人单机 · 红中万能牌 · 抓码结算</text>
+  <text x="84" y="362" fill="#b9d3bf" font-size="22" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif">Cocos Creator 3.8.8  /  TypeScript</text>
+  <g fill="none" stroke="#d7bd79" stroke-opacity=".7" stroke-width="2">
+    <rect x="80" y="418" width="126" height="44" rx="22"/>
+    <rect x="220" y="418" width="126" height="44" rx="22"/>
+    <rect x="360" y="418" width="126" height="44" rx="22"/>
+  </g>
+  <g fill="#f1e3b8" font-size="18" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif" text-anchor="middle">
+    <text x="143" y="447">本地存档</text>
+    <text x="283" y="447">三名电脑</text>
+    <text x="423" y="447">四人牌局</text>
+  </g>
+  <g opacity=".92">
+    <rect x="647" y="104" width="865" height="492" rx="246" fill="#052b25" stroke="url(#gold)" stroke-width="8"/>
+    <rect x="676" y="133" width="807" height="434" rx="217" fill="url(#felt)" stroke="#d4b86f" stroke-opacity=".62" stroke-width="2"/>
+    <ellipse cx="1080" cy="350" rx="260" ry="126" fill="none" stroke="#d6bb76" stroke-opacity=".3" stroke-width="2"/>
+    <ellipse cx="1080" cy="350" rx="224" ry="96" fill="none" stroke="#d6bb76" stroke-opacity=".18" stroke-width="2"/>
+  </g>
+  <g>
+    <circle cx="1080" cy="171" r="31" fill="#e4d2a0"/>
+    <circle cx="1080" cy="530" r="31" fill="#e0b276"/>
+    <circle cx="741" cy="350" r="31" fill="#d98e68"/>
+    <circle cx="1419" cy="350" r="31" fill="#b9d0a7"/>
+    <g fill="#17392d" font-size="15" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">
+      <text x="1080" y="176">N</text><text x="1080" y="535">S</text>
+      <text x="741" y="355">W</text><text x="1419" y="355">E</text>
+    </g>
+  </g>
+  <g transform="translate(1018 258)">
+    <rect x="8" y="12" width="124" height="176" rx="16" fill="#041e19" opacity=".45"/>
+    <rect width="124" height="176" rx="16" fill="url(#ivory)" stroke="url(#gold)" stroke-width="4"/>
+    <rect x="9" y="9" width="106" height="158" rx="11" fill="none" stroke="#c9ae69" stroke-opacity=".55" stroke-width="2"/>
+    <text x="62" y="119" text-anchor="middle" fill="#bd3035" font-size="91" font-weight="700" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif">中</text>
+  </g>
+  <g transform="translate(900 472)">
+    <g fill="url(#ivory)" stroke="#c5a95f" stroke-width="2">
+      <rect x="0" y="0" width="42" height="62" rx="6"/><rect x="47" y="0" width="42" height="62" rx="6"/>
+      <rect x="94" y="0" width="42" height="62" rx="6"/><rect x="141" y="0" width="42" height="62" rx="6"/>
+      <rect x="188" y="0" width="42" height="62" rx="6"/><rect x="235" y="0" width="42" height="62" rx="6"/>
+    </g>
+    <g fill="#bb3439" font-size="26" font-weight="700" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif" text-anchor="middle">
+      <text x="21" y="40">一</text><text x="68" y="40">二</text><text x="115" y="40">三</text>
+      <text x="162" y="40">四</text><text x="209" y="40">五</text><text x="256" y="40">六</text>
+    </g>
+  </g>
+</svg>
