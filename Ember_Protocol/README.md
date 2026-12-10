@@ -1,6 +1,6 @@
 # 余烬协议
 
-![TapTap 游戏页](https://www.taptap.cn/app/955799)
+![余烬协议游戏图标](https://img-tc.tapimg.com/market/images/FjAVwUI6D_sVeMDUY0XYmGWDvO2e.png/_tap_appicon_m.jpg)
 
 **单人策略游戏** ｜ 三消 × 回合制战斗 × 义体构筑 ｜ TapTap 制造 / Lua ｜ 公开测试
 
