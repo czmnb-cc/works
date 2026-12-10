@@ -64,7 +64,6 @@
 
 - **[▶ 网页端试玩](https://dafeng-hongzhong-mahjong.pages.dev/)**
 - **演示视频**：待补充公开播放链接。
-- **Android APK 下载**：待补充公开下载链接。
 
 ## 当前范围
 
