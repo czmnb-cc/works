@@ -1,6 +1,6 @@
 # 大枫红中麻将
 
-![大枫红中麻将作品集封面插画（非游戏截图）](cover.svg)
+![大枫红中麻将大厅风格封面插画（非游戏截图）](cover-lobby.png)
 
 **四人单机地方麻将** ｜ 1 名玩家 + 3 名电脑 ｜ Cocos Creator 3.8.8 / TypeScript ｜ Web 与 Android 测试构建
 

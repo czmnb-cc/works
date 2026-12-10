@@ -48,7 +48,8 @@ works/
 │   └── 展示视频.mp4
 └── Dafeng_Hongzhong_Mahjong/     # 作品 02 · 大枫红中麻将
     ├── README.md                 # 作品说明、玩法与工程记录
-    └── cover.svg                 # 作品集封面插画
+    ├── cover-lobby.png           # 大厅风格作品集封面
+    └── 视频演示.mp4                # 点击 View raw 下载
 ```
 
 > 后续新增作品按同样结构放进根目录，并在此处登记。
