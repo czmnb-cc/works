@@ -6,7 +6,7 @@
 
 > 以红中万能牌和抓码结算为核心，把一场地方规则麻将从定庄、摸打、碰杠一路做到结算、续局与本地战绩。
 
-**项目状态**：单机核心玩法与主要配套系统已实现。最新源代码更新至 **2026-12-10**；目前可查到的 Web R1 与 Android R5 验收记录对应较早构建。项目没有公开在线试玩包，Android 真机覆盖安装验收与好友联机尚未完成。
+**项目状态**：单机核心玩法与主要配套系统已实现，网页端已提供在线试玩。公开演示视频与 Android APK 下载链接待补充；Android 真机覆盖安装验收与好友联机尚未完成。
 
 ---
 
@@ -20,7 +20,7 @@
 | 牌数 | 136 张 |
 | 目标构建 | Web Desktop、Web Mobile、Android 测试版 |
 | 当前展示名称 | 大枫红中麻将 |
-| 最新源码记录 | [main 分支，2026-12-10](https://github.com/czmnb-cc/dafeng-hongzhong/commit/8c2864ebcf67d8bfa23d622c99f90d095a9daf3d) |
+| 网页试玩 | [打开网页端](https://dafeng-hongzhong-mahjong.pages.dev/) |
 
 ## 单局流程
 
@@ -60,15 +60,11 @@
 | Web 统一测试版 R1（2026-10-08） | 桌面 23 组、手机 26 组浏览器验收通过；核心规则、存档、积分、战绩与 100 局压力回归合计 30,887 项断言通过 | 使用隔离桌面浏览器模拟；手机模拟不等于真机验收。构建包未放在本作品集仓库 |
 | Android 测试版 R5（2026-10-11） | 版本 1.0.4-test；91 个 TypeScript 文件 0 项诊断；签名、APK 对齐、权限及资源一致性检查通过 | 构建与静态检查完成；文档明确要求后续在手机上覆盖安装复查 |
 
-## 作品资料
+## 演示与体验
 
-- [项目源码仓库](https://github.com/czmnb-cc/dafeng-hongzhong)（源仓库访问权限可能受限）
-- [完整规则说明](https://github.com/czmnb-cc/dafeng-hongzhong/blob/main/docs/%E5%A4%A7%E4%B8%B0%E7%BA%A2%E4%B8%AD%E9%BA%BB%E5%B0%86%E8%A7%84%E5%88%99.txt)
-- [Web Desktop / Mobile 验收记录](https://github.com/czmnb-cc/dafeng-hongzhong/blob/main/docs/Web%E7%BB%9F%E4%B8%80%E7%89%88%E6%9C%AC20261008R1%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%AA%8C%E6%94%B6.md)
-- [Android R5 构建与验收记录](https://github.com/czmnb-cc/dafeng-hongzhong/blob/main/docs/Android%E6%9C%80%E6%96%B0%E7%89%88R5%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%AA%8C%E6%94%B6.md)
-- [大厅与积分截图](https://github.com/czmnb-cc/dafeng-hongzhong/blob/main/%E5%A4%87%E6%A1%88%E6%9D%90%E6%96%99/20261013/01-%E5%A4%A7%E5%8E%85%E5%8F%8A%E7%A7%AF%E5%88%86.jpg)、[四人对局截图](https://github.com/czmnb-cc/dafeng-hongzhong/blob/main/%E5%A4%87%E6%A1%88%E6%9D%90%E6%96%99/20261013/08-%E5%9B%9B%E4%BA%BA%E5%AF%B9%E5%B1%80.jpg)、[胡牌结算截图](https://github.com/czmnb-cc/dafeng-hongzhong/blob/main/%E5%A4%87%E6%A1%88%E6%96%99/20261013/09-%E6%9C%AC%E5%B1%80%E8%83%A1%E7%89%8C%E5%8F%8A%E7%BB%93%E7%AE%97.jpg)。
-
-> v0.5.0 是 2026-09-25 发布的早期单机规则原型，不是当前源码的最新试玩包。当前仓库没有公开在线试玩地址。
+- **[▶ 网页端试玩](https://dafeng-hongzhong-mahjong.pages.dev/)**
+- **演示视频**：待补充公开播放链接。
+- **Android APK 下载**：待补充公开下载链接。
 
 ## 当前范围
 
