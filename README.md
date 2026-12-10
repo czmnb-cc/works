@@ -35,6 +35,20 @@
 
 ---
 
+## 🎮 03 · 余烬协议（测试）
+
+**三消 × 回合制战斗 × 义体构筑** ｜ 单人策略 ｜ TapTap 制造 / Lua ｜ 公开测试
+
+> 在 9×9 棋盘上通过颜色消除组织攻防，预判敌方行动，并用义体与道具组合打出战斗连锁。
+
+- **核心机制**：红色消除发动攻击 · 蓝色消除获得护盾 · 技能释放 · 敌方行动预告
+- **内容规模**：4 场战斗 · 50 项道具 · 完整冒险流程
+- **游玩入口**：TapTap 游戏页提供“试玩 DEMO”；不同设备可能需要对应的 TapTap 客户端
+
+**[📄 作品详情](Ember_Protocol/README.md)**　|　**[🎮 TapTap 试玩入口](https://www.taptap.cn/app/955799)**　|　**[▶ 游戏演示视频](https://tapcode-sce.spark.xd.com/videos/a531ab37-8e23-4614-b5a7-620b5a130b50/1792510666652-uploaded_85e2a8cf.mp4)**
+
+---
+
 ## 📁 仓库结构
 
 ```
@@ -46,10 +60,12 @@ works/
 │   ├── Silent_Reckoning·1987_关卡+剧情.docx
 │   ├── 游戏项目人员分工表.xlsx
 │   └── 展示视频.mp4
-└── Dafeng_Hongzhong_Mahjong/     # 作品 02 · 大枫红中麻将
-    ├── README.md                 # 作品说明、玩法与工程记录
-    ├── cover-lobby.png           # 大厅风格作品集封面
-    └── 视频演示.mp4                # 点击 View raw 下载
+├── Dafeng_Hongzhong_Mahjong/     # 作品 02 · 大枫红中麻将
+│   ├── README.md                 # 作品说明、玩法与工程记录
+│   ├── cover-lobby.png           # 大厅风格作品集封面
+│   └── 视频演示.mp4                # 点击 View raw 下载
+└── Ember_Protocol/               # 作品 03 · 余烬协议
+    └── README.md                 # 玩法说明、TapTap 试玩入口与演示视频
 ```
 
 > 后续新增作品按同样结构放进根目录，并在此处登记。
