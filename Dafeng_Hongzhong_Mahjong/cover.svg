@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img" aria-labelledby="title desc">
-  <title id="title">大丰红中麻将作品集封面插画</title>
+  <title id="title">大枫红中麻将作品集封面插画</title>
   <desc id="desc">绿金色麻将桌与红色中牌的作品集封面，不是游戏截图。</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -24,7 +24,7 @@
   <rect x="24" y="24" width="1552" height="652" rx="22" fill="none" stroke="url(#gold)" stroke-opacity=".55" stroke-width="2"/>
   <path d="M56 118h488" stroke="#d9bd76" stroke-opacity=".5" stroke-width="2"/>
   <text x="80" y="94" fill="#e5ce91" font-size="20" font-family="Arial, sans-serif" letter-spacing="5">LOCAL TABLE · LOCAL RULES</text>
-  <text x="80" y="235" fill="#fff2d0" font-size="76" font-weight="700" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif">大丰红中麻将</text>
+  <text x="80" y="235" fill="#fff2d0" font-size="76" font-weight="700" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif">大枫红中麻将</text>
   <text x="84" y="302" fill="#d9c78f" font-size="27" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif">四人单机 · 红中万能牌 · 抓码结算</text>
   <text x="84" y="362" fill="#b9d3bf" font-size="22" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif">Cocos Creator 3.8.8  /  TypeScript</text>
   <g fill="none" stroke="#d7bd79" stroke-opacity=".7" stroke-width="2">

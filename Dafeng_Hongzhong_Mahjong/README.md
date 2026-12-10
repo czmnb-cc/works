@@ -1,6 +1,6 @@
-# 大丰红中麻将
+# 大枫红中麻将
 
-![大丰红中麻将作品集封面插画（非游戏截图）](cover.svg)
+![大枫红中麻将作品集封面插画（非游戏截图）](cover.svg)
 
 **四人单机地方麻将** ｜ 1 名玩家 + 3 名电脑 ｜ Cocos Creator 3.8.8 / TypeScript ｜ Web 与 Android 测试构建
 
@@ -19,7 +19,7 @@
 | 引擎与语言 | Cocos Creator 3.8.8、TypeScript |
 | 牌数 | 136 张 |
 | 目标构建 | Web Desktop、Web Mobile、Android 测试版 |
-| 当前展示名称 | 大丰红中麻将 |
+| 当前展示名称 | 大枫红中麻将 |
 | 最新源码记录 | [main 分支，2026-12-10](https://github.com/czmnb-cc/dafeng-hongzhong/commit/8c2864ebcf67d8bfa23d622c99f90d095a9daf3d) |
 
 ## 单局流程
