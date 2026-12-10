@@ -31,7 +31,7 @@
 - **工程记录**：Web 桌面/手机浏览器验收；Android 测试 APK 构建与静态检查
 - **当前范围**：网页端可试玩并提供演示视频；好友联机与 Android 真机验收未完成
 
-**[📄 作品详情](Dafeng_Hongzhong_Mahjong/README.md)**　|　**[🗒 版本开发与更新日志](Dafeng_Hongzhong_Mahjong/版本开发与更新日志.md)**　|　**[▶ 演示视频（点击 View raw 下载）](Dafeng_Hongzhong_Mahjong/视频演示.mp4)**　|　**[🌐 网页端试玩](https://dafeng-hongzhong-mahjong.pages.dev/)**
+**[📄 作品详情](Dafeng_Hongzhong_Mahjong/README.md)**　|　**[▶ 演示视频（点击 View raw 下载）](Dafeng_Hongzhong_Mahjong/视频演示.mp4)**　|　**[🌐 网页端试玩](https://dafeng-hongzhong-mahjong.pages.dev/)**
 
 ---
 
